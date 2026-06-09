@@ -23,9 +23,10 @@ I am a results-driven **.NET Full Stack Developer** with 3.5 years of profession
 
 ### 📂 Highlighted Repositories
 
-- **[EmployeeLeaveSystem_BackEnd]**: Fault-tolerant .NET Core REST API featuring xUnit tests, stateful JWT role-based access controls, and modular architecture.
-- **[OrderIn](./OrderIn)**: Full Stack Office Lunch Order System POC featuring a robust ASP.NET Core Web API backend paired seamlessly with an Angular interface.
-- **[MedicationManagementAPI](./MedicationManagementAPI)**: High-performance data management API featuring complex relational querying and optimized storage indexes.
+- **RideMatchingSystem**
+- **EmployeeLeaveSystem_BackEnd**
+- **OrderIn**
+- **MedicationManagementAPI**
 
 ---
 
